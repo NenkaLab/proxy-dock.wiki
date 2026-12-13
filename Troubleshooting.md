@@ -37,7 +37,7 @@ First look at the **Logs** page: it usually says why.
 - Linux: the PC proxy works on GNOME and KDE; hotkeys work on X11, not Wayland.
 - Server blocks for VLESS, VMess, Trojan, TUIC and AnyTLS have no WebSocket or gRPC.
 
-Found a bug? [Open an issue](https://github.com/NenkaLab/proxy-dock/issues).
+Found a bug? [Open an issue](https://github.com/NenkaLab/proxy-dock/issues). A security problem? [Report it privately](https://github.com/NenkaLab/proxy-dock/security/advisories/new), not in an issue ([security policy](https://github.com/NenkaLab/proxy-dock/blob/main/SECURITY.md)). Something hard to use with a screen reader, the keyboard or large text? [Tell us](https://github.com/NenkaLab/proxy-dock/issues/new?template=accessibility.yml) ([accessibility](https://github.com/NenkaLab/proxy-dock/blob/main/ACCESSIBILITY.md)). Want to help? See [contributing](https://github.com/NenkaLab/proxy-dock/blob/main/CONTRIBUTING.md).
 
 ---
 
