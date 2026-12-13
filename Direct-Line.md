@@ -1,4 +1,4 @@
-<sub>[한국어](회선-직결)</sub>
+<sub>**English** · [한국어](회선-직결) · [日本語](回線直結) · [简体中文](线路直连) · [繁體中文](線路直連)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/wiki/direct-line-dark.png">

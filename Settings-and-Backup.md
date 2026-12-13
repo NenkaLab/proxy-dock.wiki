@@ -1,4 +1,4 @@
-<sub>[한국어](설정과-백업)</sub>
+<sub>**English** · [한국어](설정과-백업) · [日本語](設定とバックアップ) · [简体中文](设置与备份) · [繁體中文](設定與備份)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/wiki/settings-dark.png">
@@ -12,7 +12,7 @@ Change something and a bar appears at the bottom: press **Apply** (or Ctrl+S) to
 | Category | Main settings |
 |---|---|
 | Proxy defaults | Allowed sites, block private network, DNS server; subscription for other devices, web dashboard, watch exits. Each card can override these in its editor |
-| System | Start at login, run as administrator, hotkeys, firewall rule against other PCs |
+| System and startup | Start at login, run as administrator, hotkeys, firewall rule against other PCs |
 | Display | Language (8), theme and colour, text size, app scale, fonts |
 | Proxy engine | sing-box version |
 | Logs | Save logs to files, daily log backup |

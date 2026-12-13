@@ -1,4 +1,4 @@
-<sub>[한국어](문제-해결)</sub>
+<sub>**English** · [한국어](문제-해결) · [日本語](トラブルシューティング) · [简体中文](故障排除) · [繁體中文](疑難排解)</sub>
 
 First look at the **Logs** page: it usually says why.
 
@@ -6,7 +6,7 @@ First look at the **Logs** page: it usually says why.
 |---|---|
 | A card does not start | Read the reason on the card. The port may be in use: **Check availability** in the editor |
 | It runs but no site opens | Is the big switch on **Home** on? Check the Router rules with **Test rules** |
-| My phone or another PC cannot connect | Use the address `0.0.0.0`, not `127.0.0.1`. Check the firewall (and **Settings → System**). From outside, forward the port on your router |
+| My phone or another PC cannot connect | Use the address `0.0.0.0`, not `127.0.0.1`. Check the firewall (and **Settings → System and startup**). From outside, forward the port on your router |
 | Certificate or server name error | In the editor, press **Detect from server** next to SNI |
 | A subscription shows no servers | Change **Fetch as** to Clash or v2rayN |
 | TUN does not start | Allow administrator rights. Try another network stack |

@@ -1,4 +1,4 @@
-<sub>[한국어](자동화)</sub>
+<sub>**English** · [한국어](자동화) · [日本語](自動化) · [简体中文](自动化) · [繁體中文](自動化設定)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/wiki/routines-dark.png">
@@ -32,7 +32,7 @@ Cards, IF switches and hand-picked groups have a **Schedule** section in their e
 
 ## Hotkeys
 
-**Settings → System → Hotkeys**: keys that work in any program, to turn ProxyDock on or off, flip a switch, or move a group to its next member.
+**Settings → System and startup → Hotkeys**: keys that work in any program, to turn ProxyDock on or off, flip a switch, or move a group to its next member.
 
 ## Command line
 

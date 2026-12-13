@@ -1,4 +1,4 @@
-<sub>[한국어](ProxyDock-한국어)</sub>
+<sub>**English** · [한국어](ProxyDock-한국어) · [日本語](ProxyDock-日本語) · [简体中文](ProxyDock-简体中文) · [繁體中文](ProxyDock-繁體中文)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/canvas-dark.png">

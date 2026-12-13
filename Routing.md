@@ -1,4 +1,4 @@
-<sub>[한국어](길-나누기)</sub>
+<sub>**English** · [한국어](길-나누기) · [日本語](経路の振り分け) · [简体中文](分流) · [繁體中文](流量分流)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/router-dark.png">

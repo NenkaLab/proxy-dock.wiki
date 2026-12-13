@@ -1,4 +1,4 @@
-<sub>[한국어](빠른-시작)</sub>
+<sub>**English** · [한국어](빠른-시작) · [日本語](クイックスタート) · [简体中文](快速上手) · [繁體中文](快速入門)</sub>
 
 This makes a local proxy that your browser can use, going out through a server you have.
 
