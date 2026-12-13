@@ -1,23 +1,39 @@
-**English** · [한국어](Home-ko)
+<sub>[한국어](ProxyDock-한국어)</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/canvas-dark.png">
   <img src="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/canvas-light.png" width="100%" alt="Canvas">
 </picture>
 
-ProxyDock is a desktop app that runs several proxies and tunnels side by side. Link **inbound** blocks (how traffic enters, e.g. a local SOCKS5 port) to **outbound** blocks (how it leaves, e.g. a Shadowsocks server) on a canvas, and turn each card on or off.
+ProxyDock runs several proxies on your PC at once. You build them on a **canvas**: a block for where traffic comes in, a block for where it goes out, and a line between them.
 
-These pages follow the **How to use** page inside the app (Settings → How to use).
+**For example:**
 
-## Contents
+- Your browser uses a local proxy that goes out through your VPN server.
+- Games go through the fastest of three servers, everything else goes direct.
+- Your phone connects to your PC from outside and reaches the office network.
 
-- [Installation](Installation)
-- [Getting started](Getting-Started)
-- [Canvas](Canvas)
-- [Block types](Block-Types)
-- [Routing and groups](Routing-and-Groups)
-- [Log, stats and connection test](Logs-and-Statistics)
-- [More features](More-Features)
-- [Settings and backup](Settings-and-Backup)
-- [Direct line](Direct-Line)
-- [Troubleshooting](Troubleshooting)
+## Start here
+
+1. [Installation](Installation): download and install.
+2. [Quick start](Quick-Start): your first proxy in five minutes.
+3. [Canvas](Canvas): how blocks and lines work.
+
+## Everything else
+
+| Page | What it covers |
+|---|---|
+| [Blocks](Blocks) | Which block does what |
+| [Routing](Routing) | Send some sites one way and the rest another way |
+| [Other devices](Other-Devices) | Use ProxyDock from a phone or another PC |
+| [Automation](Automation) | Switch setups by network or time, hotkeys, command line |
+| [Monitoring](Monitoring) | Logs, traffic, connection test, speed test |
+| [Settings and backup](Settings-and-Backup) | Settings, backups, updates |
+| [Direct line](Direct-Line) | Let some traffic bypass a VPN |
+| [Troubleshooting](Troubleshooting) | When something does not work |
+
+The same guide is in the app: **Settings → How to use**.
+
+---
+
+[Installation](Installation) →

@@ -1,1 +1,1 @@
-[README](https://github.com/NenkaLab/proxy-dock#readme) · [Releases](https://github.com/NenkaLab/proxy-dock/releases) · [Issues](https://github.com/NenkaLab/proxy-dock/issues)
+[ProxyDock](https://github.com/NenkaLab/proxy-dock) · [Releases](https://github.com/NenkaLab/proxy-dock/releases) · [Issues](https://github.com/NenkaLab/proxy-dock/issues)

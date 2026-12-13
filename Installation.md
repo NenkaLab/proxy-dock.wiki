@@ -1,21 +1,42 @@
-<sub>[한국어](Installation-ko)</sub>
+<sub>[한국어](설치)</sub>
 
-From [Releases](https://github.com/NenkaLab/proxy-dock/releases):
+Download from [Releases](https://github.com/NenkaLab/proxy-dock/releases). The proxy engine ([sing-box](https://github.com/SagerNet/sing-box)) is included.
 
-- **Windows 10 / 11**: `ProxyDock-<version>-windows-x64-setup.exe` installs it for your user (no administrator
-  needed); the `.zip` is the same app as a folder.
-- **macOS** (Apple Silicon): open the `.dmg` and drag ProxyDock into Applications. It is not notarized by Apple, so
-  macOS blocks the first start: open System Settings → Privacy & Security and click **Open Anyway** (right-click →
-  Open no longer works on macOS 15 and later), or clear the download mark in Terminal:
-  ```
-  xattr -dr com.apple.quarantine /Applications/ProxyDock.app
-  ```
-- **Linux** (x64): the `.AppImage` runs as it is (`chmod +x` it first); the `.tar.gz` is the same app as a folder.
+## Windows 10 / 11
 
-Settings are saved in `%APPDATA%\ProxyDock` (Windows), `~/Library/Application Support/ProxyDock` (macOS) or
-`~/.config/ProxyDock` (Linux); version 3 reads and keeps the settings of 2.x. The **How to use** page in the app
-explains the rest. ProxyDock 3 is a rewrite in Rust; 2.x (the Python app) is on the [`old`](https://github.com/NenkaLab/proxy-dock/tree/old) branch.
+Run `ProxyDock-<version>-windows-x64-setup.exe`. It installs for your user only, so no administrator rights are needed.
+
+Prefer no installer? The `.zip` is the same app in a folder.
+
+## macOS (Apple Silicon)
+
+1. Open the `.dmg` and drag ProxyDock into Applications.
+2. The app is not notarized by Apple, so macOS blocks the first start. Go to **System Settings → Privacy & Security** and click **Open Anyway**.
+
+Or remove the download mark in Terminal:
+
+```
+xattr -dr com.apple.quarantine /Applications/ProxyDock.app
+```
+
+## Linux (x64)
+
+Make the `.AppImage` executable (`chmod +x`) and run it. The `.tar.gz` is the same app in a folder.
+
+## Where settings are kept
+
+| System | Folder |
+|---|---|
+| Windows | `%APPDATA%\ProxyDock` |
+| macOS | `~/Library/Application Support/ProxyDock` |
+| Linux | `~/.config/ProxyDock` |
+
+Coming from version 2.x? Your settings are read as they are.
+
+## Updates
+
+ProxyDock checks for a new version once a day and installs it for you (installed copies only). You can turn this off in **Settings → Updates**.
 
 ---
 
-[Home](Home) · [Getting started](Getting-Started) →
+← [Home](Home) · [Quick start](Quick-Start) →
