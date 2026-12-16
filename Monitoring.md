@@ -17,13 +17,13 @@
 - **Latency**: the small badge on an outbound block. Measure one block or all of them.
 - **Test speed**: right-click an outbound block. Measures response time, download and upload through it.
 - **Check exit IP and DNS**: right-click an outbound block. Shows the address and country websites see, and warns if DNS goes to another country.
-- **Watch exits** (Settings → Proxy defaults): checks running servers every few minutes and tells you when one stops answering.
+- **Watch exits** (Settings → Proxy): checks running servers every few minutes and tells you when one stops answering.
 
 ## Logs
 
 - Filter by card or level, search with Ctrl+F, copy lines with Ctrl+C.
 - Right-click a connection line → **Show path on the canvas** to see the way it took.
-- **Settings → Logs** can save logs to files, hide addresses in them, and back them up once a day.
+- **Settings → Logs and backup** can save logs to files, hide addresses in them, and back them up once a day.
 - An **event log** is always kept for 7 days: why a card stopped or restarted.
 
 ---

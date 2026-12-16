@@ -13,7 +13,7 @@
 
 ## One address for all your servers
 
-**Settings → Proxy defaults → Subscription for other devices** gives one address. Add it as a subscription on a phone and it gets every server card that is running. Add `/clash` to the end for Clash apps.
+**Settings → Remote access → Subscription for other devices** gives one address. Add it as a subscription on a phone and it gets every server card that is running. Add `/clash` to the end for Clash apps.
 
 ## A PAC file
 
@@ -21,7 +21,7 @@ HTTP and SOCKS5 blocks can serve a **PAC file** (automatic proxy setup). Copy it
 
 ## Control ProxyDock from your phone
 
-**Settings → Proxy defaults → Web dashboard** gives a private web page (copy the address or scan the QR code). From a phone on the same network you can start and stop cards, flip switches, pick group members and change profiles.
+**Settings → Remote access → Web dashboard** gives a private web page (copy the address or scan the QR code). From a phone on the same network you can start and stop cards, flip switches, pick group members and change profiles.
 
 ## Keep it safe
 

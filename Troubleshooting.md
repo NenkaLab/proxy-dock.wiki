@@ -18,7 +18,7 @@ First look at the **Logs** page: it usually says why.
 
 | Key | Does |
 |---|---|
-| Alt+1 … Alt+9 | Home, Canvas, Proxy, Statistics, Connections, Connection test, Logs, Routines, Settings |
+| Alt+1 … Alt+9 | Home, Canvas, Proxy, Statistics, Connections, Network test, Logs, Routines, Settings |
 | Ctrl+S | Apply settings / save in an editor |
 | Ctrl+F | Search (logs, canvas) |
 | Esc | Close a dialog |

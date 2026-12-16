@@ -9,14 +9,16 @@ Change something and a bar appears at the bottom: press **Apply** (or Ctrl+S) to
 
 ## What is where
 
+Features you turn on or off as a whole (watch exits, web dashboard, sign-in, subscription, automatic backups) are cards with a switch on top: their settings show only while the switch is on. Settings you rarely change are folded under **Advanced**. The search box at the top (**Ctrl+F**) finds any setting by a word of its name or description and takes you to it.
+
 | Category | Main settings |
 |---|---|
-| Proxy defaults | Allowed sites, block private network, DNS server; subscription for other devices, web dashboard, watch exits. Each card can override these in its editor |
+| General | Language (8), theme and colour, text size, app scale, quit with the X button; window see-through and fonts |
 | System and startup | Start at login, run as administrator, hotkeys, firewall rule against other PCs |
-| Display | Language (8), theme and colour, text size, app scale, fonts |
+| Proxy | Allowed sites, block private network, idle timeout, DNS server, watch exits. Each card can override these in its editor |
+| Remote access | Web dashboard (port, address, HTTPS, sign-in), subscription for other devices. See [Other devices](Other-Devices) |
 | Proxy engine | sing-box version |
-| Logs | Save logs to files, daily log backup |
-| Backup | Back up and restore all settings |
+| Logs and backup | Save logs to files, hide addresses in them, daily log backup; back up and restore all settings, automatic backup |
 | Updates | Check for updates at start |
 | Direct line | See [Direct line](Direct-Line) |
 
