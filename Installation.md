@@ -31,11 +31,11 @@ Make the `.AppImage` executable (`chmod +x`) and run it. The `.tar.gz` is the sa
 | macOS | `~/Library/Application Support/ProxyDock` |
 | Linux | `~/.config/ProxyDock` |
 
-Coming from version 2.x? Your settings are read as they are.
+Coming from version 2.x or 3.x? Your settings are read as they are.
 
 ## Updates
 
-ProxyDock checks for a new version once a day and installs it for you (installed copies only). You can turn this off in **Settings → Updates**.
+ProxyDock checks for a new version once a day and installs it for you (installed copies only). You can turn this off in **Settings → System and startup**.
 
 ---
 

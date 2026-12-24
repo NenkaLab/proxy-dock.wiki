@@ -2,21 +2,23 @@
 
 This makes a local proxy that your browser can use, going out through a server you have.
 
-## 1. Add the two blocks
+## 1. Make the proxy
 
-On an empty canvas, ProxyDock offers a few ways to start. Pick one, or do it by hand:
+**Step by step**: on the first start, with an empty canvas, ProxyDock opens a guide. Choose **Make a proxy step by step**. Later, the same steps are behind **New proxy** on Home and **New proxy, step by step...** in the canvas menu. Choose who uses it, where it goes out (a share link, a subscription, a server you know ...), and its name and port. ProxyDock makes it, starts it, checks the connection and shows the address to use.
+
+**By hand**, block by block:
 
 1. Open **Canvas**.
-2. Add an **inbound** block, for example **SOCKS5**. This is the door on your PC.
+2. Press the **+** button (or right-click an empty spot) and add an **inbound** block, for example **SOCKS5**. This is the door on your PC.
 3. Add an **outbound** block for your server, for example **Shadowsocks**, and fill in its address and password.
-   Have a share link (`ss://`, `vless://`, `hy2://` ...)? Copy it and add the block **from the clipboard** instead.
+   Have a share link (`ss://`, `vless://`, `hy2://` ...)? Copy it and choose **Add outbound → From a share link (clipboard)** instead.
 4. Drag from the inbound block's pin to the outbound block's pin to link them.
 
 Double-click any block to edit it.
 
 ## 2. Turn it on
 
-Press **Run** (▶) on the inbound block. It shows *Running*, or *Error* with the reason.
+A proxy made step by step already runs. Otherwise right-click the inbound block → **Run**, use its switch on **Home**, or click it in the tray menu. It shows *Running*, or *Error* with the reason.
 
 One inbound block and the path behind it is called a **card**. Each card runs on its own, so if one fails the others keep going.
 
@@ -38,7 +40,8 @@ Other ways to use it:
 </picture>
 
 - The big switch turns all of ProxyDock on or off. Off, every card stays ready but refuses all traffic, so it works as a kill switch.
-- Below it: how many cards run, current speed, your switches and [Direct line](Direct-Line) VMs.
+- Below it: live speed with a 60-second graph, every proxy with its own switch (and why one failed), your IF switches, [Direct line](Direct-Line) VMs, profiles and routines.
+- **New proxy** makes another one step by step, and **Stop all** stops every card.
 
 ## The tray
 

@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/proxies-dark.png">
-  <img src="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/proxies-light.png" width="100%" alt="Proxy list">
+  <img src="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/proxies-light.png" width="100%" alt="Proxies on Home">
 </picture>
 
-The **Proxy** page lists the same blocks as the canvas, as a plain list.
+**Home** lists your proxies, each with a switch that turns it on or off. You can also right-click an inbound block on the [canvas](Canvas) → **Run**, or click its card in the tray menu. Blocks are added and edited on the canvas.
 
 ## Inbound blocks (where traffic enters)
 

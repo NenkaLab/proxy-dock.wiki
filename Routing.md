@@ -26,11 +26,13 @@ A rule can look at:
 
 The **Simple** view has ready-made templates: *Ads and trackers → Block*, *Local network → Direct*, *Sites of one country*, and more.
 
-Not sure where a site goes? Right-click the canvas → **Test rules**.
+Not sure where a site goes? Open the canvas's [inspection mode](Canvas) → **Test rules**.
 
 ## IF switch: an on / off lever
 
 An IF block in **switch** mode has no condition: on sends everything to *then*, off sends it to *else*. Flip it on the canvas, the Home page, the tray, a hotkey or a [routine](Automation).
+
+It takes effect at once, without restarting the card: only the connections whose way changed are closed.
 
 Typical use is a **kill switch**: *then* goes to your VPN, *else* goes to Block.
 

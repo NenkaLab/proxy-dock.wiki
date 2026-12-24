@@ -7,7 +7,7 @@
 
 ## Profiles
 
-A profile is a whole board saved under a name, such as *Home* or *Office*. Right-click the empty canvas → **Profiles** to save one or switch. Switching saves the board you leave first.
+A profile is a whole board saved under a name, such as *Home* or *Office*. Save one or switch on the Home page, or by right-clicking the empty canvas → **Profiles**. Switching saves the board you leave first.
 
 ## Routines
 
@@ -17,7 +17,7 @@ Each routine has:
 
 - **When**: the conditions, for example *on the Wi-Fi OFFICE-WIFI*, *wired network*, *my address is in 10.20.0.0/16*, *between 23:00 and 07:00*, *on weekdays*. All must match, or any one.
 - **Then**: what to do: load a profile, flip a switch, turn ProxyDock or a card on or off, pick a group member, show a notice.
-- **When it stops** (optional): what to do afterwards.
+- **Otherwise** (optional): what to do when the routine stops being active.
 
 **This network** fills in the network you are on now. ProxyDock checks the network every 20 seconds and the time every minute.
 

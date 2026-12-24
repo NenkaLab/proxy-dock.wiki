@@ -9,7 +9,7 @@ When a VPN or TUN takes over your whole PC, **Direct line** lets chosen blocks s
 
 ## How to use it
 
-1. **Settings → Direct line**: type a name, choose the network card (wired or Wi-Fi), and press **Add**. Read the warning and accept it.
+1. **Settings → Direct line**: type a name and press **Add**. Choose its network card (wired or Wi-Fi) and press **Create**. Read the warning and accept it.
 2. Edit an outbound block and set **Network interface** to **Direct line (*name*)**.
 3. Traffic through that block now goes around the VPN.
 

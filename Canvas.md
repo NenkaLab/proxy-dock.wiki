@@ -9,13 +9,13 @@ Traffic flows from left to right: an **inbound** block on the left, maybe some b
 
 ## Blocks
 
-| Colour | Kind | Examples |
+| Kind | What it does | Examples |
 |---|---|---|
-| Green | Inbound: where traffic enters | SOCKS5, HTTP, TUN, a server for your phone |
-| Purple | Middle: chooses the way | Router, IF switch |
-| Blue | Outbound: where traffic leaves | Direct, a VPN server, a group, Block |
+| Inbound | Where traffic enters | SOCKS5, HTTP, TUN, a server for your phone |
+| Middle | Chooses the way | Router, IF switch |
+| Outbound | Where traffic leaves | Direct, a VPN server, a group, Block |
 
-See [Blocks](Blocks) and [Routing](Routing) for each kind.
+Add a block with the **+** button of the toolbar, or by right-clicking an empty spot. Double-click a block to edit it, and right-click an inbound block → **Run** to start its card. See [Blocks](Blocks) and [Routing](Routing) for each kind.
 
 ## Lines
 
@@ -30,20 +30,29 @@ While traffic flows, lines get thicker and dots move along them. A line into **B
 - **Group boxes**: select several blocks → **Group blocks**. Give the group a name and colour, or collapse it into one small block.
 - **Pass-through**: a box that bundles lines so they do not cross all over the board.
 - **Wireless pair**: two blocks with the same number (#1) act as one line, for blocks far apart.
-- **Notes**: right-click the empty canvas → **Add a note**.
+- **Notes**: right-click the empty canvas → **Note**.
 - **Colours**: right-click a block → **Block colour**.
 
 None of these change how traffic flows; they only make the board easier to read.
+
+## Inspection mode
+
+Looks at the board without changing it. Open it from the toolbar, from the empty canvas's menu, or by right-clicking a block. A dock takes the toolbar's place until you press its X or Esc.
+
+- **Check a connection**: press the block to start from (A), then the one it should reach (B). It says whether A leads to B and through which blocks, or why nothing passes now.
+- **Test rules**: choose a card, a router or an IF and type a site or address. It names the rule that takes it, and lights the way.
 
 ## Handy tools
 
 Right-click the empty canvas for:
 
-- **Test rules**: type a site and see which way it would go.
-- **Snippets**: save some blocks and paste copies later.
+- **New proxy, step by step...**: makes a proxy, starts it and checks the connection. See [Quick start](Quick-Start).
+- **Snippets**: put copies of saved blocks on the board. To save some, select them, right-click → **Save as snippet**.
 - **Profiles**: keep whole boards, like *Home* and *Work*, and switch between them.
 - **Import a Clash / sing-box config**: turns an existing config into blocks.
-- **Search** (Ctrl+F) and **Minimap**.
+- **Find a block** (Ctrl+F).
+
+The toolbar at the bottom also has the **Minimap**: the whole board in a corner. Click it to go there.
 
 ## Keys
 
@@ -51,10 +60,13 @@ Right-click the empty canvas for:
 |---|---|
 | Ctrl+Z / Ctrl+Y | Undo / redo |
 | F2 · Ctrl+D · Delete | Rename · duplicate · delete |
+| Enter · Shift+F10 · Ctrl+G | Edit · open the menu · group |
 | Ctrl+0 | Show the whole board |
 | Ctrl+F | Find a block |
-| Wheel · Shift+wheel | Zoom · scroll sideways |
-| Arrow keys | Move to the next block along the lines |
+| Wheel | Zoom |
+| Drag with the middle button | Move the view |
+| Arrow keys | Move the selected blocks |
+| Ctrl + arrow keys | Go to the block before / after along the lines, or above / below |
 
 ---
 

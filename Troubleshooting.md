@@ -5,7 +5,7 @@ First look at the **Logs** page: it usually says why.
 | Problem | Try this |
 |---|---|
 | A card does not start | Read the reason on the card. The port may be in use: **Check availability** in the editor |
-| It runs but no site opens | Is the big switch on **Home** on? Check the Router rules with **Test rules** |
+| It runs but no site opens | Is the big switch on **Home** on? Check the Router rules with **Test rules** in the canvas's [inspection mode](Canvas) |
 | My phone or another PC cannot connect | Use the address `0.0.0.0`, not `127.0.0.1`. Check the firewall (and **Settings → System and startup**). From outside, forward the port on your router |
 | Certificate or server name error | In the editor, press **Detect from server** next to SNI |
 | A subscription shows no servers | Change **Fetch as** to Clash or v2rayN |
@@ -18,9 +18,9 @@ First look at the **Logs** page: it usually says why.
 
 | Key | Does |
 |---|---|
-| Alt+1 … Alt+9 | Home, Canvas, Proxy, Statistics, Connections, Network test, Logs, Routines, Settings |
+| Alt+1 … Alt+8 | Home, Statistics, Connections, Canvas, Routines, Network test, Logs, Settings |
 | Ctrl+S | Apply settings / save in an editor |
-| Ctrl+F | Search (logs, canvas) |
+| Ctrl+F | Search (canvas, connections, logs, settings) |
 | Esc | Close a dialog |
 
 ## Start options

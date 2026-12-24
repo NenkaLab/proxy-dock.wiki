@@ -32,7 +32,7 @@ ProxyDock runs several proxies on your PC at once. You build them on a **canvas*
 | [Direct line](Direct-Line) | Let some traffic bypass a VPN |
 | [Troubleshooting](Troubleshooting) | When something does not work |
 
-The same guide is in the app: **Settings → How to use**.
+The same guide is in the app: **Settings → About → How to use**.
 
 ---
 
