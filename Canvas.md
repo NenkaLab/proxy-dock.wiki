@@ -27,6 +27,8 @@ While traffic flows, lines get thicker and dots move along them. A line into **B
 
 ## Tidying up
 
+- **Bend points**: double-click a line to add a point, then drag it to lead the line around blocks. It snaps level with the point or pin next to it; hold Alt to place it freely. Select a point and press Delete to remove it; the line stays.
+- **Line shape**: right-click the empty canvas → **Line shape** for curves, right angles or straight lines. Right-click a line to change only that one.
 - **Group boxes**: select several blocks → **Group blocks**. Give the group a name and colour, or collapse it into one small block.
 - **Pass-through**: a box that bundles lines so they do not cross all over the board.
 - **Wireless pair**: two blocks with the same number (#1) act as one line, for blocks far apart.
