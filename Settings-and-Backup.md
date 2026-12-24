@@ -1,8 +1,8 @@
 <sub>**English** · [한국어](설정과-백업) · [日本語](設定とバックアップ) · [简体中文](设置与备份) · [繁體中文](設定與備份)</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/wiki/settings-dark.png">
-  <img src="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/wiki/settings-light.png" width="100%" alt="Settings">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/wiki/settings-dark.png">
+  <img src="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/wiki/settings-light.png" width="100%" alt="Settings">
 </picture>
 
 Change something and a bar appears at the bottom: press **Apply** (or Ctrl+S) to save, or **Revert** to undo it. You can look at another page first; the changes wait.
@@ -20,7 +20,7 @@ Each category has a tab. Features you turn on or off as a whole (web dashboard, 
 | Direct line | See [Direct line](Direct-Line) |
 | Logs and backup | Save logs to files, hide addresses in them, daily log backup; back up and restore all settings, automatic backup |
 | App lock | Ways to unlock, when to lock, two-step code, admin lock. See below |
-| About | Versions of ProxyDock and sing-box, how to use, licences |
+| About | Versions of RouteDock and sing-box, how to use, licences |
 
 ## Backup
 
@@ -36,7 +36,7 @@ Each category has a tab. Features you turn on or off as a whole (web dashboard, 
 
 ## App lock
 
-**Settings → App lock** encrypts all the settings and asks for a way to unlock (a password, a PIN, a key file, Windows Hello ...) when ProxyDock opens and before a setting changes. The proxies keep running while it is locked. Write down the **recovery phrase** you get when you turn it on: it opens the settings when every other way is lost.
+**Settings → App lock** encrypts all the settings and asks for a way to unlock (a password, a PIN, a key file, Windows Hello ...) when RouteDock opens and before a setting changes. The proxies keep running while it is locked. Write down the **recovery phrase** you get when you turn it on: it opens the settings when every other way is lost.
 
 ## Your passwords
 

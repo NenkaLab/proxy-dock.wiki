@@ -12,7 +12,7 @@ First look at the **Logs** page: it usually says why.
 | TUN does not start | Allow administrator rights. Try another network stack |
 | IPv6 stops working with TUN | Turn off **Strict route** |
 | A Direct line is not ready | Is Hyper-V on, and did you allow administrator rights? Press **Check now** |
-| The update does not install | It works only for installed copies. Accept the prompt to close ProxyDock |
+| The update does not install | It works only for installed copies. Accept the prompt to close RouteDock |
 
 ## Keyboard shortcuts
 
@@ -27,7 +27,7 @@ First look at the **Logs** page: it usually says why.
 
 - `--hidden`: start in the tray without a window.
 - `--logs`: open the Logs page.
-- `PROXYDOCK_HOME=<folder>`: keep settings in another folder (portable use).
+- `ROUTEDOCK_HOME=<folder>`: keep settings in another folder (portable use).
 
 ## Known limits
 
@@ -37,7 +37,7 @@ First look at the **Logs** page: it usually says why.
 - Linux: the PC proxy works on GNOME and KDE; hotkeys work on X11, not Wayland.
 - Server blocks for VLESS, VMess, Trojan, TUIC and AnyTLS have no WebSocket or gRPC.
 
-Found a bug? [Open an issue](https://github.com/NenkaLab/proxy-dock/issues). A security problem? [Report it privately](https://github.com/NenkaLab/proxy-dock/security/advisories/new), not in an issue ([security policy](https://github.com/NenkaLab/proxy-dock/blob/main/SECURITY.md)). Something hard to use with a screen reader, the keyboard or large text? [Tell us](https://github.com/NenkaLab/proxy-dock/issues/new?template=accessibility.yml) ([accessibility](https://github.com/NenkaLab/proxy-dock/blob/main/ACCESSIBILITY.md)). Want to help? See [contributing](https://github.com/NenkaLab/proxy-dock/blob/main/CONTRIBUTING.md).
+Found a bug? [Open an issue](https://github.com/NenkaLab/route-dock/issues). A security problem? [Report it privately](https://github.com/NenkaLab/route-dock/security/advisories/new), not in an issue ([security policy](https://github.com/NenkaLab/route-dock/blob/main/SECURITY.md)). Something hard to use with a screen reader, the keyboard or large text? [Tell us](https://github.com/NenkaLab/route-dock/issues/new?template=accessibility.yml) ([accessibility](https://github.com/NenkaLab/route-dock/blob/main/ACCESSIBILITY.md)). Want to help? See [contributing](https://github.com/NenkaLab/route-dock/blob/main/CONTRIBUTING.md).
 
 ---
 

@@ -1,11 +1,11 @@
-<sub>**English** · [한국어](ProxyDock-한국어) · [日本語](ProxyDock-日本語) · [简体中文](ProxyDock-简体中文) · [繁體中文](ProxyDock-繁體中文)</sub>
+<sub>**English** · [한국어](RouteDock-한국어) · [日本語](RouteDock-日本語) · [简体中文](RouteDock-简体中文) · [繁體中文](RouteDock-繁體中文)</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/canvas-dark.png">
-  <img src="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/canvas-light.png" width="100%" alt="Canvas">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/canvas-dark.png">
+  <img src="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/canvas-light.png" width="100%" alt="Canvas">
 </picture>
 
-ProxyDock runs several proxies on your PC at once. You build them on a **canvas**: a block for where traffic comes in, a block for where it goes out, and a line between them.
+RouteDock runs several proxies on your PC at once. You build them on a **canvas**: a block for where traffic comes in, a block for where it goes out, and a line between them.
 
 **For example:**
 
@@ -25,7 +25,7 @@ ProxyDock runs several proxies on your PC at once. You build them on a **canvas*
 |---|---|
 | [Blocks](Blocks) | Which block does what |
 | [Routing](Routing) | Send some sites one way and the rest another way |
-| [Other devices](Other-Devices) | Use ProxyDock from a phone or another PC |
+| [Other devices](Other-Devices) | Use RouteDock from a phone or another PC |
 | [Automation](Automation) | Switch setups by network or time, hotkeys, command line |
 | [Monitoring](Monitoring) | Logs, traffic, connection test, speed test |
 | [Settings and backup](Settings-and-Backup) | Settings, backups, updates |

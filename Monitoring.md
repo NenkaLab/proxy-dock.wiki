@@ -1,8 +1,8 @@
 <sub>**English** · [한국어](상태-보기) · [日本語](状態を見る) · [简体中文](查看状态) · [繁體中文](檢視狀態)</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/wiki/connection-test-dark.png">
-  <img src="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/wiki/connection-test-light.png" width="100%" alt="Connection test">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/wiki/connection-test-dark.png">
+  <img src="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/wiki/connection-test-light.png" width="100%" alt="Connection test">
 </picture>
 
 | Page | Shows |

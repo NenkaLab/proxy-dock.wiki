@@ -1,11 +1,11 @@
-<sub>[English](Home) · [한국어](ProxyDock-한국어) · **日本語** · [简体中文](ProxyDock-简体中文) · [繁體中文](ProxyDock-繁體中文)</sub>
+<sub>[English](Home) · [한국어](RouteDock-한국어) · **日本語** · [简体中文](RouteDock-简体中文) · [繁體中文](RouteDock-繁體中文)</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/canvas-dark.png">
-  <img src="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/canvas-light.png" width="100%" alt="キャンバス">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/canvas-dark.png">
+  <img src="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/canvas-light.png" width="100%" alt="キャンバス">
 </picture>
 
-ProxyDock は、PC で複数のプロキシを同時に動かすアプリです。**キャンバス**に、通信が入ってくるブロックと出ていくブロックを置いて線でつなぐだけです。
+RouteDock は、PC で複数のプロキシを同時に動かすアプリです。**キャンバス**に、通信が入ってくるブロックと出ていくブロックを置いて線でつなぐだけです。
 
 **たとえば:**
 

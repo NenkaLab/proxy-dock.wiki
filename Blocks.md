@@ -1,8 +1,8 @@
 <sub>**English** · [한국어](블록) · [日本語](ブロック) · [简体中文](块) · [繁體中文](區塊)</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/proxies-dark.png">
-  <img src="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/proxies-light.png" width="100%" alt="Proxies on Home">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/proxies-dark.png">
+  <img src="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/proxies-light.png" width="100%" alt="Proxies on Home">
 </picture>
 
 **Home** lists your proxies, each with a switch that turns it on or off. You can also right-click an inbound block on the [canvas](Canvas) → **Run**, or click its card in the tray menu. Blocks are added and edited on the canvas.

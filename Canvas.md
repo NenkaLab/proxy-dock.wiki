@@ -1,8 +1,8 @@
 <sub>**English** · [한국어](캔버스) · [日本語](キャンバス) · [简体中文](画布) · [繁體中文](畫布)</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/canvas-dark.png">
-  <img src="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/canvas-light.png" width="100%" alt="Canvas">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/canvas-dark.png">
+  <img src="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/canvas-light.png" width="100%" alt="Canvas">
 </picture>
 
 Traffic flows from left to right: an **inbound** block on the left, maybe some blocks in the middle that choose a way, and an **outbound** block on the right.

@@ -1,11 +1,11 @@
-<sub>[English](Home) · **한국어** · [日本語](ProxyDock-日本語) · [简体中文](ProxyDock-简体中文) · [繁體中文](ProxyDock-繁體中文)</sub>
+<sub>[English](Home) · **한국어** · [日本語](RouteDock-日本語) · [简体中文](RouteDock-简体中文) · [繁體中文](RouteDock-繁體中文)</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/canvas-dark.png">
-  <img src="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/canvas-light.png" width="100%" alt="캔버스">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/canvas-dark.png">
+  <img src="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/canvas-light.png" width="100%" alt="캔버스">
 </picture>
 
-ProxyDock은 PC에서 여러 프록시를 한꺼번에 돌리는 앱입니다. **캔버스**에 트래픽이 들어오는 블록과 나가는 블록을 놓고 선으로 이으면 됩니다.
+RouteDock은 PC에서 여러 프록시를 한꺼번에 돌리는 앱입니다. **캔버스**에 트래픽이 들어오는 블록과 나가는 블록을 놓고 선으로 이으면 됩니다.
 
 **예를 들면:**
 

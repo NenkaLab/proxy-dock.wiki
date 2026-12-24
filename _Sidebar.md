@@ -16,16 +16,16 @@
 
 ---
 
-- [Contributing](https://github.com/NenkaLab/proxy-dock/blob/main/CONTRIBUTING.md)
-- [Security](https://github.com/NenkaLab/proxy-dock/blob/main/SECURITY.md)
-- [Accessibility](https://github.com/NenkaLab/proxy-dock/blob/main/ACCESSIBILITY.md)
+- [Contributing](https://github.com/NenkaLab/route-dock/blob/main/CONTRIBUTING.md)
+- [Security](https://github.com/NenkaLab/route-dock/blob/main/SECURITY.md)
+- [Accessibility](https://github.com/NenkaLab/route-dock/blob/main/ACCESSIBILITY.md)
 
 </details>
 
 <details>
 <summary><b>한국어</b></summary>
 
-- [처음](ProxyDock-한국어)
+- [처음](RouteDock-한국어)
 - [설치](설치)
 - [빠른 시작](빠른-시작)
 - [캔버스](캔버스)
@@ -40,16 +40,16 @@
 
 ---
 
-- [기여 안내](https://github.com/NenkaLab/proxy-dock/blob/main/CONTRIBUTING.md)
-- [보안 정책](https://github.com/NenkaLab/proxy-dock/blob/main/SECURITY.md)
-- [접근성](https://github.com/NenkaLab/proxy-dock/blob/main/ACCESSIBILITY.md)
+- [기여 안내](https://github.com/NenkaLab/route-dock/blob/main/CONTRIBUTING.md)
+- [보안 정책](https://github.com/NenkaLab/route-dock/blob/main/SECURITY.md)
+- [접근성](https://github.com/NenkaLab/route-dock/blob/main/ACCESSIBILITY.md)
 
 </details>
 
 <details>
 <summary><b>日本語</b></summary>
 
-- [はじめに](ProxyDock-日本語)
+- [はじめに](RouteDock-日本語)
 - [インストール](インストール)
 - [クイックスタート](クイックスタート)
 - [キャンバス](キャンバス)
@@ -64,16 +64,16 @@
 
 ---
 
-- [コントリビュート](https://github.com/NenkaLab/proxy-dock/blob/main/CONTRIBUTING.md)
-- [セキュリティポリシー](https://github.com/NenkaLab/proxy-dock/blob/main/SECURITY.md)
-- [アクセシビリティ](https://github.com/NenkaLab/proxy-dock/blob/main/ACCESSIBILITY.md)
+- [コントリビュート](https://github.com/NenkaLab/route-dock/blob/main/CONTRIBUTING.md)
+- [セキュリティポリシー](https://github.com/NenkaLab/route-dock/blob/main/SECURITY.md)
+- [アクセシビリティ](https://github.com/NenkaLab/route-dock/blob/main/ACCESSIBILITY.md)
 
 </details>
 
 <details>
 <summary><b>简体中文</b></summary>
 
-- [首页](ProxyDock-简体中文)
+- [首页](RouteDock-简体中文)
 - [安装](安装)
 - [快速上手](快速上手)
 - [画布](画布)
@@ -88,16 +88,16 @@
 
 ---
 
-- [贡献指南](https://github.com/NenkaLab/proxy-dock/blob/main/CONTRIBUTING.md)
-- [安全策略](https://github.com/NenkaLab/proxy-dock/blob/main/SECURITY.md)
-- [无障碍](https://github.com/NenkaLab/proxy-dock/blob/main/ACCESSIBILITY.md)
+- [贡献指南](https://github.com/NenkaLab/route-dock/blob/main/CONTRIBUTING.md)
+- [安全策略](https://github.com/NenkaLab/route-dock/blob/main/SECURITY.md)
+- [无障碍](https://github.com/NenkaLab/route-dock/blob/main/ACCESSIBILITY.md)
 
 </details>
 
 <details>
 <summary><b>繁體中文</b></summary>
 
-- [首頁](ProxyDock-繁體中文)
+- [首頁](RouteDock-繁體中文)
 - [安裝](安裝)
 - [快速入門](快速入門)
 - [畫布](畫布)
@@ -112,8 +112,8 @@
 
 ---
 
-- [貢獻指南](https://github.com/NenkaLab/proxy-dock/blob/main/CONTRIBUTING.md)
-- [安全政策](https://github.com/NenkaLab/proxy-dock/blob/main/SECURITY.md)
-- [無障礙](https://github.com/NenkaLab/proxy-dock/blob/main/ACCESSIBILITY.md)
+- [貢獻指南](https://github.com/NenkaLab/route-dock/blob/main/CONTRIBUTING.md)
+- [安全政策](https://github.com/NenkaLab/route-dock/blob/main/SECURITY.md)
+- [無障礙](https://github.com/NenkaLab/route-dock/blob/main/ACCESSIBILITY.md)
 
 </details>

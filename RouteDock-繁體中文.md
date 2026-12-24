@@ -1,11 +1,11 @@
-<sub>[English](Home) · [한국어](ProxyDock-한국어) · [日本語](ProxyDock-日本語) · [简体中文](ProxyDock-简体中文) · **繁體中文**</sub>
+<sub>[English](Home) · [한국어](RouteDock-한국어) · [日本語](RouteDock-日本語) · [简体中文](RouteDock-简体中文) · **繁體中文**</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/canvas-dark.png">
-  <img src="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/canvas-light.png" width="100%" alt="畫布">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/canvas-dark.png">
+  <img src="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/canvas-light.png" width="100%" alt="畫布">
 </picture>
 
-ProxyDock 可以在電腦上同時執行多個代理。在**畫布**上放一個流量進來的區塊和一個流量出去的區塊，再用線連起來就好。
+RouteDock 可以在電腦上同時執行多個代理。在**畫布**上放一個流量進來的區塊和一個流量出去的區塊，再用線連起來就好。
 
 **例如：**
 

@@ -4,7 +4,7 @@ This makes a local proxy that your browser can use, going out through a server y
 
 ## 1. Make the proxy
 
-**Step by step**: on the first start, with an empty canvas, ProxyDock opens a guide. Choose **Make a proxy step by step**. Later, the same steps are behind **New proxy** on Home and **New proxy, step by step...** in the canvas menu. Choose who uses it, where it goes out (a share link, a subscription, a server you know ...), and its name and port. ProxyDock makes it, starts it, checks the connection and shows the address to use.
+**Step by step**: on the first start, with an empty canvas, RouteDock opens a guide. Choose **Make a proxy step by step**. Later, the same steps are behind **New proxy** on Home and **New proxy, step by step...** in the canvas menu. Choose who uses it, where it goes out (a share link, a subscription, a server you know ...), and its name and port. RouteDock makes it, starts it, checks the connection and shows the address to use.
 
 **By hand**, block by block:
 
@@ -35,17 +35,17 @@ Other ways to use it:
 ## The Home page
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/wiki/home-dark.png">
-  <img src="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/wiki/home-light.png" width="100%" alt="Home">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/wiki/home-dark.png">
+  <img src="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/wiki/home-light.png" width="100%" alt="Home">
 </picture>
 
-- The big switch turns all of ProxyDock on or off. Off, every card stays ready but refuses all traffic, so it works as a kill switch.
+- The big switch turns all of RouteDock on or off. Off, every card stays ready but refuses all traffic, so it works as a kill switch.
 - Below it: live speed with a 60-second graph, every proxy with its own switch (and why one failed), your IF switches, [Direct line](Direct-Line) VMs, profiles and routines.
 - **New proxy** makes another one step by step, and **Stop all** stops every card.
 
 ## The tray
 
-Closing the window keeps ProxyDock running in the tray.
+Closing the window keeps RouteDock running in the tray.
 
 - **Left-click** the tray icon for a small status window.
 - **Right-click** it to start or stop cards, flip switches, or quit.

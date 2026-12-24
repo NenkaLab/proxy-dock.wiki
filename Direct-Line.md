@@ -1,8 +1,8 @@
 <sub>**English** · [한국어](회선-직결) · [日本語](回線直結) · [简体中文](线路直连) · [繁體中文](線路直連)</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/wiki/direct-line-dark.png">
-  <img src="https://raw.githubusercontent.com/NenkaLab/proxy-dock/main/docs/images/wiki/direct-line-light.png" width="100%" alt="Direct line settings">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/wiki/direct-line-dark.png">
+  <img src="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/wiki/direct-line-light.png" width="100%" alt="Direct line settings">
 </picture>
 
 When a VPN or TUN takes over your whole PC, **Direct line** lets chosen blocks skip it and go straight out through your network card. You do not need to change the VPN's settings.
@@ -13,7 +13,7 @@ When a VPN or TUN takes over your whole PC, **Direct line** lets chosen blocks s
 2. Edit an outbound block and set **Network interface** to **Direct line (*name*)**.
 3. Traffic through that block now goes around the VPN.
 
-You can make several. On Windows each one is a tiny virtual machine; ProxyDock creates, starts and watches it for you, and restarts it if it loses the internet.
+You can make several. On Windows each one is a tiny virtual machine; RouteDock creates, starts and watches it for you, and restarts it if it loses the internet.
 
 ## Before you use it
 

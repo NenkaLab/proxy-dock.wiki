@@ -19,14 +19,14 @@
 
 HTTP and SOCKS5 blocks can serve a **PAC file** (automatic proxy setup). Copy its address from the block's menu and set it as "automatic proxy" on a device. Local addresses go direct.
 
-## Control ProxyDock from your phone
+## Control RouteDock from your phone
 
 **Settings → Remote access → Web dashboard** gives a private web page (copy the address or scan the QR code). From a phone on the same network you can start and stop cards, flip switches, pick group members and change profiles.
 
 ## Keep it safe
 
 - Anyone who has these addresses or QR codes can use your proxy. Do not share them.
-- On `0.0.0.0`, always set a password. ProxyDock warns in the log when you do not.
+- On `0.0.0.0`, always set a password. RouteDock warns in the log when you do not.
 - Repeated wrong passwords block that address for a while.
 
 ---
