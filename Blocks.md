@@ -17,7 +17,7 @@
 | TUN | Every app at once, even without proxy settings. Needs administrator rights |
 | Port forward | A program with no proxy setting (SSH, remote desktop): a fixed local port to one address |
 | DNS server | Answer DNS for this PC or other devices |
-| Shadowsocks · Hysteria2 · WireGuard · VLESS · VMess · Trojan · TUIC · AnyTLS server | Let your phone or another PC connect in. See [Other devices](Other-Devices) |
+| Shadowsocks · Hysteria2 · WireGuard · OpenVPN · VLESS · VMess · Trojan · TUIC · AnyTLS server | Let your phone or another PC connect in. See [Other devices](Other-Devices) |
 
 **Address**: `127.0.0.1` means this PC only. `0.0.0.0` lets other devices in; then always set a password.
 
