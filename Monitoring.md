@@ -17,7 +17,7 @@
 - **Latency**: the small badge on an outbound block. Measure one block or all of them.
 - **Test speed (download and upload)**: right-click an outbound block. Opens the speed test and measures ping, download and upload through that block.
 - **Check exit IP and DNS**: right-click an outbound block. Shows the address and country websites see, and warns if DNS goes to another country.
-- **Watch exits** (Settings → Proxy): checks running servers every few minutes and tells you when one stops answering.
+- **Watch exits** (Settings → Cards and DNS): checks running servers every few minutes and tells you when one stops answering.
 
 ## Logs
 

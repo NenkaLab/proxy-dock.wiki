@@ -13,9 +13,9 @@ Each category has a tab. Features you turn on or off as a whole (web dashboard, 
 
 | Tab | Main settings |
 |---|---|
-| Proxy | Allowed sites, block private network, idle timeout, DNS server, watch exits. Each card can override these in its editor |
+| Cards and DNS | Allowed sites, block private network, idle timeout, DNS server, watch exits. Each card can override these in its editor |
 | Display | Language (8), technical terms, theme and colour, text size, quit with the X button; window opacity and fonts |
-| System and startup | Start at login, run as administrator, check for updates at start, hotkeys, firewall rule against other PCs, newest sing-box (experimental) |
+| System and startup | Start at login, run as administrator, check for updates at start, hotkeys, firewall rule against other devices, newest sing-box (experimental) |
 | Remote access | Web dashboard (port, address, HTTPS, sign-in), subscription for other devices. See [Other devices](Other-Devices) |
 | Direct line | See [Direct line](Direct-Line) |
 | Logs and backup | Save logs to files, hide addresses in them, daily log backup; back up and restore all settings, automatic backup |
@@ -36,7 +36,7 @@ Each category has a tab. Features you turn on or off as a whole (web dashboard, 
 
 ## App lock
 
-**Settings → App lock** encrypts all the settings and asks for a way to unlock (a password, a PIN, a key file, Windows Hello ...) when RouteDock opens and before a setting changes. The proxies keep running while it is locked. Write down the **recovery phrase** you get when you turn it on: it opens the settings when every other way is lost.
+**Settings → App lock** encrypts all the settings and asks for a way to unlock (a password, a PIN, a key file, Windows Hello ...) when RouteDock opens and before a setting changes. The cards keep running while it is locked. Write down the **recovery phrase** you get when you turn it on: it opens the settings when every other way is lost.
 
 ## Your passwords
 

@@ -48,7 +48,7 @@ Looks at the board without changing it. Open it from the toolbar, from the empty
 
 Right-click the empty canvas for:
 
-- **New proxy, step by step...**: makes a proxy, starts it and checks the connection. See [Quick start](Quick-Start).
+- **New card, step by step...**: makes a card, starts it and checks the connection. See [Quick start](Quick-Start).
 - **Snippets**: put copies of saved blocks on the board. To save some, select them, right-click → **Save as snippet**.
 - **Profiles**: keep whole boards, like *Home* and *Work*, and switch between them.
 - **Import a Clash / sing-box config**: turns an existing config into blocks.

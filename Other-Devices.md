@@ -25,7 +25,7 @@ HTTP and SOCKS5 blocks can serve a **PAC file** (automatic proxy setup). Copy it
 
 ## Keep it safe
 
-- Anyone who has these addresses or QR codes can use your proxy. Do not share them.
+- Anyone who has these addresses or QR codes can use your cards. Do not share them.
 - On `0.0.0.0`, always set a password. RouteDock warns in the log when you do not.
 - Repeated wrong passwords block that address for a while.
 

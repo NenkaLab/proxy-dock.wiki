@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/proxies-dark.png">
-  <img src="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/proxies-light.png" width="100%" alt="Proxies on Home">
+  <img src="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/proxies-light.png" width="100%" alt="Cards on Home">
 </picture>
 
-**Home** lists your proxies, each with a switch that turns it on or off. You can also right-click an inbound block on the [canvas](Canvas) → **Run**, or click its card in the tray menu. Blocks are added and edited on the canvas.
+**Home** lists your cards, each with a switch that turns it on or off. You can also right-click an inbound block on the [canvas](Canvas) → **Run**, or click the card in the tray menu. Blocks are added and edited on the canvas.
 
 ## Inbound blocks (where traffic enters)
 

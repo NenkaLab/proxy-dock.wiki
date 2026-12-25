@@ -1,6 +1,6 @@
 <sub>**English** · [한국어](설치) · [日本語](インストール) · [简体中文](安装) · [繁體中文](安裝)</sub>
 
-Download from [Releases](https://github.com/NenkaLab/route-dock/releases). The proxy engine ([sing-box](https://github.com/SagerNet/sing-box)) is included.
+Download from [Releases](https://github.com/NenkaLab/route-dock/releases). The engine that runs the cards ([sing-box](https://github.com/SagerNet/sing-box)) is included.
 
 ## Windows 10 / 11
 

@@ -5,7 +5,7 @@
   <img src="https://raw.githubusercontent.com/NenkaLab/route-dock/main/docs/images/canvas-light.png" width="100%" alt="Canvas">
 </picture>
 
-RouteDock runs several proxies on your PC at once. You build them on a **canvas**: a block for where traffic comes in, a block for where it goes out, and a line between them.
+RouteDock runs several proxies, VPN servers and tunnels on your PC at once. You build them on a **canvas**: a block for where traffic comes in, a block for where it goes out, and a line between them.
 
 **For example:**
 
@@ -16,7 +16,7 @@ RouteDock runs several proxies on your PC at once. You build them on a **canvas*
 ## Start here
 
 1. [Installation](Installation): download and install.
-2. [Quick start](Quick-Start): your first proxy in five minutes.
+2. [Quick start](Quick-Start): your first card in five minutes.
 3. [Canvas](Canvas): how blocks and lines work.
 
 ## Everything else
